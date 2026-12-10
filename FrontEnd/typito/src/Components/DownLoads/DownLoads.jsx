@@ -1,5 +1,4 @@
 import React, { Component } from 'react';
-import fetch from 'isomorphic-fetch';
 import './DownLoads.css';
 import Jumbotron from 'react-bootstrap/Jumbotron'
 

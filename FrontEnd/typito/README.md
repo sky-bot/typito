@@ -1,3 +1,5 @@
+> **Current tooling:** Use Node 24 and run `npm ci`, `npm test`, and `npm run build` from this directory. `npm start` runs Vite locally. The build output is `build/`. Older Create React App instructions below are historical.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
